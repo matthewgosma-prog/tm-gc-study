@@ -1,0 +1,73 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//TM Study//Study Reminders//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Builder study reminders
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:builder-public-0715@tm-study
+DTSTAMP:20261128T050000Z
+DTSTART:20261130T071500
+DTEND:20261130T072000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA
+SUMMARY:5 builder Qs - 60 sec
+URL:https://matthewgosma-prog.github.io/tm-gc-study/#quick5-builder
+DESCRIPTION:Tap to start: https://matthewgosma-prog.github.io/tm-gc-study/#quick5-builder
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:5 builder Qs - 60 sec
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:builder-public-1215@tm-study
+DTSTAMP:20261128T050000Z
+DTSTART:20261130T121500
+DTEND:20261130T122000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA
+SUMMARY:5 builder Qs - 60 sec
+URL:https://matthewgosma-prog.github.io/tm-gc-study/#quick5-builder
+DESCRIPTION:Tap to start: https://matthewgosma-prog.github.io/tm-gc-study/#quick5-builder
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:5 builder Qs - 60 sec
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:builder-public-1645@tm-study
+DTSTAMP:20261128T050000Z
+DTSTART:20261130T164500
+DTEND:20261130T165000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA
+SUMMARY:5 builder Qs - 60 sec
+URL:https://matthewgosma-prog.github.io/tm-gc-study/#quick5-builder
+DESCRIPTION:Tap to start: https://matthewgosma-prog.github.io/tm-gc-study/#quick5-builder
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:5 builder Qs - 60 sec
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:builder-public-2030@tm-study
+DTSTAMP:20261128T050000Z
+DTSTART:20261130T203000
+DTEND:20261130T203500
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA
+SUMMARY:Streak check: 5 builder Qs
+URL:https://matthewgosma-prog.github.io/tm-gc-study/#quick5-builder
+DESCRIPTION:Tap to start: https://matthewgosma-prog.github.io/tm-gc-study/#quick5-builder
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Streak check: 5 builder Qs
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
